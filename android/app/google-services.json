@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "506896369347",
+    "project_id": "linguago2",
+    "storage_bucket": "linguago2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:506896369347:android:fe58b073c2891162958476",
+        "android_client_info": {
+          "package_name": "com.example.linguago2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8XvlZSD3aBmCr2lGOKF95aZvzBHWzBTs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
